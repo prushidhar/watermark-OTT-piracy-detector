@@ -1,0 +1,26 @@
+﻿__pycache__/
+.pycache/
+.tmp-tests/
+reports/
+*.pyc
+*.pyo
+*.avi
+screenrecording.mp4
+Untitled video - Made with Clipchamp.mp4
+Untitled-1.exe
+Untitled-2.exe
+.vscode/
+detection_report_*.json
+detection_results.csv
+piracy_report.csv
+watermark_detection_preview.avi
+
+README.new.md
+
+test_workspace_ultimate/
+sandbox_probe_dir/
+sandbox_write_probe.txt
+
+input_video.mp4
+decoded_pattern.txt
+Untitled-2.c
